@@ -1,0 +1,3 @@
+qiskit devshim
+qiskit_aer devshim
+python 3.13.18

@@ -1,0 +1,6 @@
+N,qubits,oracle_logical_gates,oracle_mcx_like,k_opt_M1,oracle_transpiled_cx,grover_total_cx_k_opt
+4,15,101,57,1,n/a,n/a
+8,16,157,101,2,n/a,n/a
+16,17,281,205,3,n/a,n/a
+32,18,519,407,4,n/a,n/a
+64,19,971,791,6,n/a,n/a

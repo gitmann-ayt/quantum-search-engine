@@ -1,0 +1,7 @@
+N,circuit,qubits,logical_depth,logical_gates,logical_multi_qubit_gates,logical_gate_counts,transpiled_depth,transpiled_gates,transpiled_cx,statevector_runtime_s,shots_runtime_s
+16,oracle,17,232,267,201,"ccx: 4, cx: 134, h: 2, mcx: 63, x: 64",n/a,n/a,n/a,,
+16,diffusion,4,7,19,1,"h: 10, mcx: 1, x: 8",n/a,n/a,n/a,,
+16,full Grover (k=3),17,718,862,606,"ccx: 12, cx: 402, h: 40, mcx: 192, x: 216",n/a,n/a,n/a,0.657,0.603
+32,oracle,18,474,519,407,"ccx: 8, cx: 272, h: 2, mcx: 127, x: 110",n/a,n/a,n/a,,
+32,diffusion,5,7,23,1,"h: 12, mcx: 1, x: 10",n/a,n/a,n/a,,
+32,full Grover (k=4),18,1925,2173,1632,"ccx: 32, cx: 1088, h: 61, mcx: 512, x: 480",n/a,n/a,n/a,3.363,3.439

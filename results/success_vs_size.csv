@@ -1,0 +1,5 @@
+N,M,query,qubits,k_opt,theory,simulated,classical_expected_queries
+8,1,department = CS AND GPA >= 3.0 AND age <= 21 AND not eligible,16,2,0.945312,0.945312,4.5
+16,1,department = CS AND GPA >= 3.0 AND age <= 21 AND not eligible,17,3,0.961319,0.961319,8.5
+32,1,department = CS AND GPA >= 3.0 AND age <= 22 AND eligible,18,4,0.999182,0.999182,16.5
+64,1,department = CS AND GPA >= 3.0 AND age <= 20 AND eligible,19,6,0.996586,0.996586,32.5
